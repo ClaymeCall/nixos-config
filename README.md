@@ -50,3 +50,8 @@ config one by one, with many in-between imperfect step.
 | **Screen Recording**        | [wf-recorder][wf-recorder] + [OBS][OBS] |
 | **Clipboard**               |   [wl-clip-persist][wl-clip-persist]    |
 | **Color Picker**            |        [hyprpicker][hyprpicker]         |
+
+## AI Usage Disclosure
+
+AI assistance on this project was marginal: mostly documentation and learning. The implementation was written and maintained manually — NixOS configs being niche, AI tools were largely unhelpful early on, and help came mainly from forums and Discord. The dendritic refactor was done entirely without AI; afterwards AI was used only marginally for maintenance.
+
